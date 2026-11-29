@@ -1,0 +1,8 @@
+{
+  "name": "RaaS",
+  "description": "منصة سعودية متخصصة لمساعدة المنشآت التجارية على إنشاء وتوثيق ملفاتها الجديدة على Google Business Profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
